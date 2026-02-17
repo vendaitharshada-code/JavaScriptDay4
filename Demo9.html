@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Class Object</h1>
+    <script>
+        class Employee
+        {
+             id=102;
+             name="riya";
+             salary=200000;
+             constructor(i,n,s)
+             {
+                this.id=i;
+                this.name=n;
+                this.salary=s;
+
+             }
+             disEmp()
+             {
+                console.log(this.id+" "+this.name+" "+this.salary)
+             }
+        }
+        var e=new Employee(112,"Neha",230000);
+        console.log(e);
+        console.log(e.id);
+        e.disEmp();
+    </script>
+    
+</body>
+</html>

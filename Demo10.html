@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Class Object</h1>
+    <script>
+        function Emp(id,name,salary)
+        {
+            this.i=id;
+            this.n=name;
+            this.sal=salary;
+            this.show=function(){
+                console.log(this.i+":"+this.n+":"+this.sal)
+            }
+
+        }
+        var ee=new Emp(123,"Neha",20000);
+        console.log(ee)
+        console.log(ee.i)
+        ee.show();
+    </script>
+    
+</body>
+</html>
